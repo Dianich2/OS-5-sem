@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab6/Lab-06-condL/build/CMakeFiles/Lab-06-condL.dir
+/mnt/c/OS/Lab6/Lab-06-condL/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab6/Lab-06-condL/build/CMakeFiles/rebuild_cache.dir

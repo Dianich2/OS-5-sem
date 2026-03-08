@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/Lab-07cL.dir/Lab-07cL.c.o" -o Lab-07cL

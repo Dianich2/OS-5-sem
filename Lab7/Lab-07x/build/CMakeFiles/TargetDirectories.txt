@@ -1,0 +1,3 @@
+C:/OS/Lab7/Lab-07x/build/CMakeFiles/Lab-07x.dir
+C:/OS/Lab7/Lab-07x/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab7/Lab-07x/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,3 @@
+cmake_minimum_required(VERSION 3.30)
+project(Lab-08aL C)
+add_executable(Lab-08aL Lab-08aL.c)

@@ -1,0 +1,56 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class="ActivityMonitor"
+ClassGuid={b86dff51-a31e-4bac-b3cf-e8cfe75c9fc2}
+Provider=%Msft%
+DriverVer=12/18/2025,1.0.0.0
+CatalogFile=Lab09mf.cat
+PnpLockdown=1
+
+[DestinationDirs]
+DefaultDestDir      = 12
+Lab09mf.DriverFiles = 12
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+Lab09mf.sys = 1,,
+
+[DefaultInstall.NTamd64]
+CopyFiles = Lab09mf.DriverFiles
+
+[Lab09mf.DriverFiles]
+Lab09mf.sys
+
+[DefaultInstall.NTamd64.Services]
+AddService = %Lab09mfServiceName%,,Lab09mf.Service
+
+[Lab09mf.Service]
+DisplayName    = %Lab09mfServiceName%
+Description    = %Lab09mfServiceDesc%
+ServiceBinary  = %12%\Lab09mf.sys
+ServiceType    = 2 ;    SERVICE_FILE_SYSTEM_DRIVER
+StartType      = 3 ;    SERVICE_DEMAND_START
+ErrorControl   = 1 ;    SERVICE_ERROR_NORMAL
+LoadOrderGroup = "FSFilter Activity Monitor"
+AddReg         = Lab09mf.AddRegistry
+Dependencies   = FltMgr
+
+[Lab09mf.AddRegistry]
+HKR,"Parameters","SupportedFeatures",0x00010001,0x3
+HKR,"Parameters\Instances","DefaultInstance",0x00000000,%DefaultInstance%
+HKR,"Parameters\Instances\"%Instance1.Name%,"Altitude",0x00000000,%Instance1.Altitude%
+HKR,"Parameters\Instances\"%Instance1.Name%,"Flags",0x00010001,%Instance1.Flags%
+
+[Strings]
+Msft               = "Dianich"
+Lab09mfServiceDesc = "Lab09mf mini-filter driver"
+Lab09mfServiceName = "Lab09mf"
+DiskName		   = "Lab09mf Installation Disk"
+DefaultInstance    = "Lab09mf Instance"
+Instance1.Name     = "Lab09mf Instance"
+Instance1.Altitude = "370030"
+Instance1.Flags    = 0x0
+
+

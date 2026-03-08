@@ -1,0 +1,3 @@
+C:/OS/Lab6/Lab-06-bar_cross/build/CMakeFiles/Lab-06-bar_cross.dir
+C:/OS/Lab6/Lab-06-bar_cross/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab6/Lab-06-bar_cross/build/CMakeFiles/ZERO_CHECK.dir

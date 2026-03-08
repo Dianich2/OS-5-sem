@@ -1,0 +1,3 @@
+C:/OS/Lab9/Lab-09-async/build/CMakeFiles/Lab-09-async.dir
+C:/OS/Lab9/Lab-09-async/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab9/Lab-09-async/build/CMakeFiles/ZERO_CHECK.dir

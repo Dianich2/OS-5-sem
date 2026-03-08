@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/Lab-06-condL.dir/Lab-06-condL.c.o" -o Lab-06-condL

@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab6/Lab-06-conds_cross/buildL/CMakeFiles/Lab-06-conds_cross.dir
+/mnt/c/OS/Lab6/Lab-06-conds_cross/buildL/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab6/Lab-06-conds_cross/buildL/CMakeFiles/rebuild_cache.dir

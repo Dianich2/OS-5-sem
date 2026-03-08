@@ -1,0 +1,3 @@
+/mnt/c/os/build/CMakeFiles/OS.dir
+/mnt/c/os/build/CMakeFiles/edit_cache.dir
+/mnt/c/os/build/CMakeFiles/rebuild_cache.dir

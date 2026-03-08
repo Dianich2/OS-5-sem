@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab3/Lab-03d-clientL/build/CMakeFiles/Lab-03d-clientL.dir
+/mnt/c/OS/Lab3/Lab-03d-clientL/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab3/Lab-03d-clientL/build/CMakeFiles/rebuild_cache.dir

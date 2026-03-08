@@ -1,0 +1,10 @@
+^C:\OS\LAB3\LAB-03-9-10-CHI\BUILD\CMAKEFILES\87213988D390B7E77A895C17A88B780B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab3/Lab-03-9-10-Chi -BC:/OS/Lab3/Lab-03-9-10-Chi/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab3/Lab-03-9-10-Chi/build/Lab-03-9-10-Chi.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^C:\OS\LAB4\LAB-04P2\BUILD\CMAKEFILES\F365F0AB8DE9D0F7FE2E31EBE79622ED\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab4/Lab-04p2 -BC:/OS/Lab4/Lab-04p2/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab4/Lab-04p2/build/Lab-04p2.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,3 @@
+C:/OS/Lab9/Lab-09a/build/CMakeFiles/Lab-09a.dir
+C:/OS/Lab9/Lab-09a/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab9/Lab-09a/build/CMakeFiles/ZERO_CHECK.dir

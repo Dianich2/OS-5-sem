@@ -1,0 +1,10 @@
+^C:\OS\LAB8\LAB-08B\BUILD\CMAKEFILES\57B3115695F2FB029AC11572716D7F83\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab8/Lab-08b -BC:/OS/Lab8/Lab-08b/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab8/Lab-08b/build/Lab-08b.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

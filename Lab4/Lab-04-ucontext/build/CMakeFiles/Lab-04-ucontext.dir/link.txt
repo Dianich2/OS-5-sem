@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/Lab-04-ucontext.dir/Lab-04-ucontext.c.o" -o Lab-04-ucontext

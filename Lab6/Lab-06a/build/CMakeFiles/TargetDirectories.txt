@@ -1,0 +1,3 @@
+C:/OS/Lab6/Lab-06a/build/CMakeFiles/Lab-06a.dir
+C:/OS/Lab6/Lab-06a/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab6/Lab-06a/build/CMakeFiles/ZERO_CHECK.dir

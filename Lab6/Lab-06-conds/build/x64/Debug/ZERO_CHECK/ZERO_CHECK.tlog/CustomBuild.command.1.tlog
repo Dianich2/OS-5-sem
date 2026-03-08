@@ -1,0 +1,10 @@
+^C:\OS\LAB6\LAB-06-CONDS\BUILD\CMAKEFILES\30DE6E0B48F4625B2352A4ED5EA4B656\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab6/Lab-06-conds -BC:/OS/Lab6/Lab-06-conds/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab6/Lab-06-conds/build/Lab-06-conds.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

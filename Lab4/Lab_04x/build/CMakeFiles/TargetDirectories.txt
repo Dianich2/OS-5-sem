@@ -1,0 +1,3 @@
+C:/OS/Lab4/Lab_04x/build/CMakeFiles/Lab_04x.dir
+C:/OS/Lab4/Lab_04x/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab4/Lab_04x/build/CMakeFiles/ZERO_CHECK.dir

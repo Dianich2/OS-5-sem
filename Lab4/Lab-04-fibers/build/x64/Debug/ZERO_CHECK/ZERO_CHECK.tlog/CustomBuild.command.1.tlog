@@ -1,0 +1,10 @@
+^C:\OS\LAB4\LAB-04-FIBERS\BUILD\CMAKEFILES\9BA033909D2CFB913E08F4A836B02D8B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab4/Lab-04-fibers -BC:/OS/Lab4/Lab-04-fibers/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab4/Lab-04-fibers/build/Lab-04-fibers.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

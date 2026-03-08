@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <TestCertificate>CN="WDKTestCert USER,134105951982910311" | 6F47ED5BE080DC9EB0D47F1294957B1CA00648CB</TestCertificate>
+  </PropertyGroup>
+</Project>

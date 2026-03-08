@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/Lab-04pL.dir/Lab-04pL.c.o" -o Lab-04pL

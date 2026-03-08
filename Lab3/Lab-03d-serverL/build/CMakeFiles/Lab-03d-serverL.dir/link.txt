@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/Lab-03d-serverL.dir/main.c.o" -o Lab-03d-serverL

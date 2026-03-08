@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab9/Lab-09bL/build/CMakeFiles/Lab-09bL.dir
+/mnt/c/OS/Lab9/Lab-09bL/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab9/Lab-09bL/build/CMakeFiles/rebuild_cache.dir

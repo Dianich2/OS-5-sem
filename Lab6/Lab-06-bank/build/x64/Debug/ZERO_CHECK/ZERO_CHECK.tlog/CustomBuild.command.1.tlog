@@ -1,0 +1,10 @@
+^C:\OS\LAB6\LAB-06-BANK\BUILD\CMAKEFILES\5C2075F54B789703E3F84E27D43BFE34\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab6/Lab-06-bank -BC:/OS/Lab6/Lab-06-bank/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab6/Lab-06-bank/build/Lab-06-bank.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

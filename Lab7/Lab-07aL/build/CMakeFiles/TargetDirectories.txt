@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab7/Lab-07aL/build/CMakeFiles/Lab-07aL.dir
+/mnt/c/OS/Lab7/Lab-07aL/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab7/Lab-07aL/build/CMakeFiles/rebuild_cache.dir

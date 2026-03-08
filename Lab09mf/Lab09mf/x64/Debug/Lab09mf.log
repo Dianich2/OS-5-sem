@@ -1,0 +1,26 @@
+﻿  Building 'Lab09mf' with toolset 'WindowsKernelModeDriver10.0' and the 'Desktop' target platform.
+  Stamping x64\Debug\Lab09mf.inf
+  Stamping [Version] section with DriverVer=12/20/2025,13.31.16.817
+  main.c
+  Lab09mf.vcxproj -> C:\OS\Lab09mf\x64\Debug\Lab09mf.sys
+  Done Adding Additional Store
+  Successfully signed: C:\OS\Lab09mf\x64\Debug\Lab09mf.sys
+  
+  ........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  C:\OS\Lab09mf\x64\Debug\Lab09mf\lab09mf.cat
+  Set catalog attribute.
+  WdkVersion: 10.0.26100.0
+  Set catalog attribute.
+  WdkAssemblyVersion: 10.0.26100.6584
+  Done Adding Additional Store
+  Successfully signed: C:\OS\Lab09mf\x64\Debug\Lab09mf\lab09mf.cat
+  

@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/bufForLab-06bLProc.dir/bufForLab-06bLProc.c.o" -o bufForLab-06bLProc

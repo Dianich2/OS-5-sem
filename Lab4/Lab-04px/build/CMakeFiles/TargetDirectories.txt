@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab4/Lab-04px/build/CMakeFiles/Lab-04px.dir
+/mnt/c/OS/Lab4/Lab-04px/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab4/Lab-04px/build/CMakeFiles/rebuild_cache.dir

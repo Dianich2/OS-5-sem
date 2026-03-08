@@ -1,0 +1,3 @@
+C:/OS/Lab3/Lab-03-9-10-Chi/build/CMakeFiles/Lab-03-9-10-Chi.dir
+C:/OS/Lab3/Lab-03-9-10-Chi/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab3/Lab-03-9-10-Chi/build/CMakeFiles/ZERO_CHECK.dir

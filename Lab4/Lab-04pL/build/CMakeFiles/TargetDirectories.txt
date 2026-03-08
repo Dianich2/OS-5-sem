@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab4/Lab-04pL/build/CMakeFiles/Lab-04pL.dir
+/mnt/c/OS/Lab4/Lab-04pL/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab4/Lab-04pL/build/CMakeFiles/rebuild_cache.dir

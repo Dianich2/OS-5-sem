@@ -1,0 +1,3 @@
+C:/OS/Lab3/Lab-03d-server/build/CMakeFiles/Lab-03d-server.dir
+C:/OS/Lab3/Lab-03d-server/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab3/Lab-03d-server/build/CMakeFiles/ZERO_CHECK.dir

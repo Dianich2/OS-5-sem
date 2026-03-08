@@ -1,0 +1,1 @@
+/usr/bin/clang "CMakeFiles/Lab-06-conds_cross.dir/Lab-06-conds_cross.c.o" "CMakeFiles/Lab-06-conds_cross.dir/crossAPI.c.o" -o Lab-06-conds_cross

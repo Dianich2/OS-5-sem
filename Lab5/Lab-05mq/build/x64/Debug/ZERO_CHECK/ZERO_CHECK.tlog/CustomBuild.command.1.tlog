@@ -1,0 +1,10 @@
+^C:\OS\LAB5\LAB-05MQ\BUILD\CMAKEFILES\E0403F8F3642192FF0B10849D510FCA1\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/OS/Lab5/Lab-05mq -BC:/OS/Lab5/Lab-05mq/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/OS/Lab5/Lab-05mq/build/Lab-05mq.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

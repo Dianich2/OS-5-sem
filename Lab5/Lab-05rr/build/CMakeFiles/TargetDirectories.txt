@@ -1,0 +1,3 @@
+C:/OS/Lab5/Lab-05rr/build/CMakeFiles/Lab-05rr.dir
+C:/OS/Lab5/Lab-05rr/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab5/Lab-05rr/build/CMakeFiles/ZERO_CHECK.dir

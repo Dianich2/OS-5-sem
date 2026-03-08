@@ -1,0 +1,3 @@
+C:/OS/Lab8/Lab-08a/build/CMakeFiles/Lab-08a.dir
+C:/OS/Lab8/Lab-08a/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab8/Lab-08a/build/CMakeFiles/ZERO_CHECK.dir

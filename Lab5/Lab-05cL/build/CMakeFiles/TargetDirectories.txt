@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab5/Lab-05cL/build/CMakeFiles/Lab-05cL.dir
+/mnt/c/OS/Lab5/Lab-05cL/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab5/Lab-05cL/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,3 @@
+/mnt/c/OS/Lab8/Lab-08cL2/build/CMakeFiles/Lab-08cL2.dir
+/mnt/c/OS/Lab8/Lab-08cL2/build/CMakeFiles/edit_cache.dir
+/mnt/c/OS/Lab8/Lab-08cL2/build/CMakeFiles/rebuild_cache.dir

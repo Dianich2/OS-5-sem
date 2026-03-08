@@ -1,0 +1,3 @@
+C:/OS/Lab4/Lab-04-fibers/build/CMakeFiles/Lab-04-fibers.dir
+C:/OS/Lab4/Lab-04-fibers/build/CMakeFiles/ALL_BUILD.dir
+C:/OS/Lab4/Lab-04-fibers/build/CMakeFiles/ZERO_CHECK.dir
